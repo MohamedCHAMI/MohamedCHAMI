@@ -17,6 +17,14 @@ Most of my work lives in private repos — client platforms, internal tools, int
 and automation built over the years. **If you need a solution for something, get in
 touch.** There's a good chance I've already built something close to it.
 
+### 📱 Apps I built
+
+| App | What it is |
+|---|---|
+| [ChessVox](https://chessvox.com) | Chess training: puzzles, game review, openings — web, iOS, Android |
+| [PicAI Prompts](https://picaiprompts.com) | AI image prompt library — web, iOS, Android |
+| [FitFuture](https://fitfuturenow.com) | Exercise library and workouts — web, iOS, Android |
+
 ### 🌍 Find me
 
 | | |
@@ -24,7 +32,8 @@ touch.** There's a good chance I've already built something close to it.
 | Website | [mohamedchami.com](https://mohamedchami.com) |
 | LinkedIn | [in/chamimohamed](https://www.linkedin.com/in/chamimohamed/) |
 | Instagram | [@mohamed.chami](https://www.instagram.com/mohamed.chami/) |
-| Product | [picaiprompts.com](https://picaiprompts.com) |
+| Portfolio | [mohamedchami.com/portfolio](https://mohamedchami.com/portfolio/) |
+| Writing | [Mobile](https://mohamedchami.com/topics/mobile/) · [AI](https://mohamedchami.com/topics/ai/) · [Web](https://mohamedchami.com/topics/web/) · [IT & cloud](https://mohamedchami.com/topics/it-cloud/) |
 
 ### 💬 Work with me
 
